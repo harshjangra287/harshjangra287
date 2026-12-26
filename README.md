@@ -4,7 +4,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=harshjangra287&label=Profile%20views&color=0e75b6&style=flat" alt="harshjangra287" /> </p>
 
-- 💬 Ask me about **HTML,CSS,JS,JAVA**
+- 💬 Ask me about **Python, Machine Learning, Generative AI, Agentic AI**
 
 - 📫 How to reach me **harshjangra287@gmail.com**
 
